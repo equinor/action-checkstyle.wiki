@@ -20,7 +20,7 @@ git remote add upstream git@github.com:dbelyaev/action-checkstyle.git
 # update (full rebase and push tags)
 git fetch upstream
 git rebase upstream/master
-git push
+git push --force
 git push --tags
 ```
 
